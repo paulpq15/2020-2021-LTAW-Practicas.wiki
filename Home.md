@@ -6,8 +6,16 @@
 
 # Contenidos
 
+
+
 ## CV
 Hola a todos, me llamo *Paul Pico Quiroz* y soy estudiante del grado de **ISAM** de la UJRC.
 * Mis Redes Sociales:
-  * [Twitter](https://twitter.com/paulyyyto)
-  * [Instagram](https://www.instagram.com/paulyyto/?hl=es)
+  * [Twitter](https://twitter.com/?lang=es)
+  * [Instagram](https://www.instagram.com/)
+
+## Descripción técnica del equipo
+| Componente |       | 
+|------------|-------|
+|  Hardware  | Se trata de una portatil Lenovo    |  
+|  Software  |  Como Sistema Operativo usa un Windows 10 con un procesador Intel Core i7  | 
