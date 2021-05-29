@@ -10,6 +10,10 @@ Se ha realizado la implementación de un Servidor Web utilizando Node.js, de for
 * El manejo de las peticiones y respuestas, se realiza mediante un servidor (funcionando en local en el puerto 9000) que a partir de la url de la petición, identifica el recurso solicitado y lo busca en el path adecuado para cada recurso y lo devuelve con una respuesta 200 OK.
 * Y en el caso en el que el recurso solicitado no existiese o se encontrase en otro path, el servidor devuelve una respuesta 404 Not Found.
 ## Front End
+El front-end de la tienda, en este caso una tienda de gorras, está formado por una página principal que es *index.html* con su correspondiente archivo css para definir el estilo (style.css). Dentro de esta página principal encontramos 4 productos de distintos estilos de gorras. Cada uno de estos productos tiene su propio fichero html y un css común para todos (producto.css).
+
+# Manual de Usuario
+
 
 
 
