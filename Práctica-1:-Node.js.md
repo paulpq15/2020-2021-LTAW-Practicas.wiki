@@ -10,12 +10,16 @@ Se ha realizado la implementación de un Servidor Web utilizando Node.js, de for
 * El manejo de las peticiones y respuestas, se realiza mediante un servidor (funcionando en local en el puerto 9000) que a partir de la url de la petición, identifica el recurso solicitado y lo busca en el path adecuado para cada recurso y lo devuelve con una respuesta 200 OK.
 * Y en el caso en el que el recurso solicitado no existiese o se encontrase en otro path, el servidor devuelve una respuesta 404 Not Found.
 ## Front End
-El front-end de la tienda, en este caso una tienda de gorras, está formado por una página principal que es *index.html* con su correspondiente archivo css para definir el estilo (style.css). Dentro de esta página principal encontramos 4 productos de distintos estilos de gorras. Cada uno de estos productos tiene su propio fichero html y un css común para todos (producto.css).
+El front-end de la tienda, en este caso una tienda de gorras, está formado por una página principal que es **index.html** con su correspondiente archivo css para definir el estilo (**style.css**). Dentro de esta página principal encontramos 4 productos de distintos estilos de gorras. Cada uno de estos productos tiene su propio fichero html y un css común para todos (**producto.css**).
 
 # Manual de Usuario
 Para iniciar el servidor, debemos ejecutar lo siguiente: 
-1. El comando "**node tienda.js**" desde el terminal y en el directorio en el cual se encuentre el fichero.
+1. Abrir Visual Studio Code y ejecutar el comando "**node tienda.js**" desde el terminal y en el directorio en el cual se encuentre el fichero.
 2. A continuación, desde un navegador web, como por ejemplo Google Chrome o Mozilla Firefox accedemos a la dirección localhost:9000.
+3. Ahi veríamos la pagina de la tienda en la cual al pinchar las imágenes nos lleva a otro página de este producto y la opción de volver a atrás a la página principal.
+4. Si pinchamos la imagen de "ver mas" nos saldria ERROR.
+
+Esto seria la pagina de la tienda, espero que os guste!!!!.
 
 
 
