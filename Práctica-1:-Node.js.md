@@ -9,6 +9,7 @@ Se ha realizado la implementación de un Servidor Web utilizando Node.js, de for
 * Se han importado los módulos http, fs y url.
 * El manejo de las peticiones y respuestas, se realiza mediante un servidor (funcionando en local en el puerto 9000) que a partir de la url de la petición, identifica el recurso solicitado y lo busca en el path adecuado para cada recurso y lo devuelve con una respuesta 200 OK.
 * Y en el caso en el que el recurso solicitado no existiese o se encontrase en otro path, el servidor devuelve una respuesta 404 Not Found.
+## Front End
 
 
 
