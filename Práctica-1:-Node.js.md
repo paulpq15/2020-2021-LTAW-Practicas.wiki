@@ -16,7 +16,7 @@ El front-end de la tienda, en este caso una tienda de gorras, está formado por 
 Para iniciar el servidor, debemos ejecutar lo siguiente: 
 1. Abrir Visual Studio Code y ejecutar el comando "**node tienda.js**" desde el terminal y en el directorio en el cual se encuentre el fichero.
 2. A continuación, desde un navegador web, como por ejemplo Google Chrome o Mozilla Firefox accedemos a la dirección localhost:9000.
-3. Ahi veríamos la pagina de la tienda en la cual al pinchar las imágenes nos lleva a otro página de este producto y la opción de volver a atrás a la página principal.
+3. Ahi veríamos la pagina de la tienda, en la cual al pinchar las imágenes de los productos nos lleva a otra página y la opción de volver a atrás a la página principal.
 4. Si pinchamos la imagen de "ver mas" nos saldria ERROR.
 
 Esto seria la pagina de la tienda, espero que os guste!!!!.
