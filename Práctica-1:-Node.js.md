@@ -13,7 +13,7 @@ Se ha realizado la implementación de un Servidor Web utilizando Node.js, de for
 El front-end de la tienda, en este caso una tienda de gorras, está formado por una página principal que es **index.html** con su correspondiente archivo css para definir el estilo (**style.css**). Dentro de esta página principal encontramos 4 productos de distintos estilos de gorras. Cada uno de estos productos tiene su propio fichero html y un css común para todos (**producto.css**).
 
 # Manual de Usuario
-Para iniciar el servidor, debemos ejecutar lo siguiente: 
+Para iniciar el servidor, descargamos la carpeta tienda y debemos ejecutar lo siguiente: 
 1. Abrir Visual Studio Code y ejecutar el comando "**node tienda.js**" desde el terminal y en el directorio en el cual se encuentre el fichero.
 2. A continuación, desde un navegador web, como por ejemplo Google Chrome o Mozilla Firefox accedemos a la dirección localhost:9000.
 3. Ahi veríamos la pagina de la tienda, en la cual al pinchar las imágenes de los productos nos lleva a otra página y la opción de volver a atrás a la página principal.
