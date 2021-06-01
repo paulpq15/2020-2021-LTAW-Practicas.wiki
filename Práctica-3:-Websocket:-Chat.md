@@ -31,10 +31,10 @@ Antes de todo, el primer paso es abrir el terminal e instalar los paquetes de no
 * npm i express
 * npm i socket.io
 
-Una vez instalado todo esto, el segundom paso es seguir esta serie de instrucciones:
+Una vez instalado todo esto, el segundo paso es seguir esta serie de instrucciones:
 1. Ir a mi usuario paulpq15 de github y descargar la carpeta P3 con todos los ficheros.
 2. Ir a Visual Studio Code y ubicarnos en la ruta donde estan estos ficheros.
-3. Al chat-server.js abrirle un terminal y ejecutar el comando **"node chat-server,js"**.
+3. Al chat-server.js abrirle un terminal y ejecutar el comando **"node chat-server.js"**.
 4. Irnos a un navegador y escribir la dirección **"localhost:9000"**
 
 Ahora podemos disfrutar del chat, espero que os guste!!!!.
